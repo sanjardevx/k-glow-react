@@ -49,7 +49,7 @@
 - **Shop** — browse, search, filter and sort the catalog; product pages with photo galleries, reviews and popularity.
 - **Order** — a shopping bag and checkout with bank-transfer receipts, or order in one tap through Telegram.
 - **Have an account** — sign up or **Sign in with Google**; see order history and a saved skin routine.
-- **Get skincare advice** — **AI Beauty**: a four-tap skin quiz that builds a morning and evening routine from products in stock, shown as an illustrated guide, or a chat for direct questions.
+- **Get skincare advice** — **AI Beauty**: a four-tap skin quiz that builds a morning and evening routine from products in stock, shown as an illustrated guide, or a chat for direct questions whose answers type out live as the AI writes them.
 - **Learn** — short video tutorials.
 - **Use their language** — switch between Uzbek, Russian and English anywhere.
 
